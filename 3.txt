@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 first in 3.txt
+=======
+fix
+>>>>>>> branch_2
